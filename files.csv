@@ -1,0 +1,18 @@
+file,right,kind,a_warning_is_right,what_is_special
+01_letter_by_letter.pdf,01_letter_by_letter.txt,file in order,no,"each letter is set by itself, in reading order"
+02_lines_as_seen.pdf,02_lines_as_seen.txt,file in order,no,"each line is stored as the eye sees it, from left to right. The usual case"
+03_latin_letters.pdf,03_latin_letters.txt,file says something else than the page,yes,ש is ù: the letters carry the numbers of Western ones (Windows-1255 bytes under WinAnsiEncoding)
+04_no_letter_table.pdf,04_no_letter_table.txt,file says something else than the page,yes,nothing about which letter a glyph is (no ToUnicode table)
+05_one_letter_lost.pdf,05_one_letter_lost.txt,file says something else than the page,yes,"the same for a single letter, נ (one entry missing in ToUnicode)"
+06_final_letters_lost.pdf,06_final_letters_lost.txt,file says something else than the page,yes,"ם is מ, ן is נ (wrong entries in ToUnicode)"
+07_drawn_twice.pdf,07_drawn_twice.txt,file says something else than the page,yes,"every line stands there twice, a hair apart, to look bold"
+08_white_words.pdf,08_white_words.txt,file says something else than the page,yes,there are words in white on white
+09_figures_in_pieces.pdf,09_figures_in_pieces.txt,file in order,no,"14,820.00 is stored in pieces, the comma and the point last, with a sign of no width (U+200B) after some digits"
+10_word_by_word.pdf,10_word_by_word.txt,file in order,no,"each word is set by itself, the first word first"
+11_picture_with_poor_text.pdf,11_picture_with_poor_text.txt,file says something else than the page,yes,"14,320.00, in the hidden text of a poor recognition (text rendering mode 3); the scan in front of it shows 14,820.00"
+12_letters_as_drawings.pdf,12_letters_as_drawings.txt,file says something else than the page,yes,no text at all; the letters are drawings
+13_two_columns.pdf,13_two_columns.txt,file in order,no,two columns; the right one comes first
+14_heading_with_english.png,14_heading_with_english.txt,file in order,no,a short line with as many English words as Hebrew ones
+15_scanned_lines.png,15_scanned_lines.txt,file in order,no,"three printed lines, for text recognition"
+16_table.pdf,16_table.txt,file in order,no,"a small table with rules, the first column at the right"
+17_dates_and_brackets.pdf,17_dates_and_brackets.txt,file in order,no,figures and brackets between Hebrew words. The brackets themselves are not marked
